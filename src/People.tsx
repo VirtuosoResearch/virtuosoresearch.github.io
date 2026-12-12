@@ -130,14 +130,6 @@ const Group: React.FC = () => {
             imageSrc: "default.jpg", // Replace with actual image path
             link: "https://virtuosoresearch.github.io/"
         },
-        {
-            name: "Shirley Yu",
-            position: "Undergraduate student",
-            details: [
-            ],
-            imageSrc: "default.jpg", // Replace with actual image path
-            link: "https://virtuosoresearch.github.io/"
-        },
 //        {
 //            name: "Mahdi Haghifam",
 //            position: "Postdoc",
