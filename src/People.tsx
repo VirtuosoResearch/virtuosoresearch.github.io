@@ -95,16 +95,6 @@ const Group: React.FC = () => {
             link: "https://ziniuzhang.github.io"
         },
         {
-            name: "Alice Duan",
-            position: "Ph.D. student",
-            details: [
-                "B.S., Peking University",
-                "M.S., University of Chicago"
-            ],
-            imageSrc: "portraits/minxuan.jpg", // Replace with actual image path
-            link: "https://virtuosoresearch.github.io/"
-        },
-        {
             name: "Tianyu Lu",
             position: "M.S. student",
             details: [

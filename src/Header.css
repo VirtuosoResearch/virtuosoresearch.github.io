@@ -10,33 +10,21 @@
     justify-content: space-between;
 }
 
-.header-logo {
-    width: 50px; /* Adjust the size of the logo */
-    height: auto;
-    margin-right: 10px; /* Space between logo and title */
-}
-
-/* Northeastern seal, sitting next to the lab logo (it used to be in the footer). */
+.header-logo,
 .header-neu-logo {
-    width: 45px;
-    height: auto;
-    margin-right: 10px;
+    display: block;
+    width: auto;
+    height: 120px;
+    flex-shrink: 0;
 }
 
 .header-content {
     display: flex;
     align-items: center;
-    /*max-width: 800px;*/
-    /*margin: 0 auto;*/
+    gap: 20px;
 }
 
-.header-title {
-    color: #333;
-    margin: 0;
-    font-size: 23px;
-}
-
-/* Two logos plus the title do not fit across a small phone at full size. */
+/* Keep both logos the same height on small phones. */
 @media (max-width: 400px) {
     .header {
         padding: 15px;
@@ -44,11 +32,11 @@
 
     .header-logo,
     .header-neu-logo {
-        width: 38px;
+        height: 96px;
     }
 
-    .header-title {
-        font-size: 20px;
+    .header-content {
+        gap: 16px;
     }
 }
 
