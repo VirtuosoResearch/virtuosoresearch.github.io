@@ -26,7 +26,7 @@ import './People.css';
 //        },
 
 
-const Member: React.FC<{ name: string, position: string, details: string[], imageSrc: string, link: string}> = ({ name, position, details, imageSrc, link }) => {
+const Member: React.FC<{ name: string, position: string, details: string[], imageSrc: string, link?: string}> = ({ name, position, details, imageSrc, link }) => {
     const imageWidth = 80; // Image width
     // var joinPath = require('path.join');
     return (
@@ -40,7 +40,7 @@ const Member: React.FC<{ name: string, position: string, details: string[], imag
                 />
             </div>
             <div className="member-details">
-                <h3><a href={link} target="_blank" rel="noopener noreferrer">{name}</a></h3> 
+                <h3>{link ? <a href={link} target="_blank" rel="noopener noreferrer">{name}</a> : name}</h3>
                 <p>{position}</p>
                 <ul>
                     {details.map((detail, index) => (
@@ -76,16 +76,6 @@ const Group: React.FC = () => {
     // Data for students and postdocs
     const phdStudentsData = [
         {
-            name: "Zhenshuo Zhang",
-            position: "Ph.D. student",
-            details: [
-                "B.Eng., Zhejiang University",
-                "M.S., Zhejiang University"
-            ],
-            imageSrc: "portraits/zhenshuo.png", // Replace with actual image path
-            link: "https://zhenshuozhang.github.io/"
-        },
-        {
             name: "Ziniu (Michael) Zhang",
             position: "Ph.D. student",
             details: [
@@ -95,6 +85,16 @@ const Group: React.FC = () => {
             link: "https://ziniuzhang.github.io"
         },
         {
+            name: "Zhenshuo Zhang",
+            position: "Ph.D. student",
+            details: [
+                "B.Eng., Zhejiang University",
+                "M.S., Zhejiang University"
+            ],
+            imageSrc: "portraits/zhenshuo.png", // Replace with actual image path
+            link: "https://zhenshuozhang.github.io/"
+        },        
+        {
             name: "Tianyu Lu",
             position: "M.S. student",
             details: [
@@ -103,22 +103,22 @@ const Group: React.FC = () => {
             imageSrc: "portraits/tianyu.jpg", // Replace with actual image path
             link: "https://www.linkedin.com/in/tianyu-lu-1a6a87326"
         },
-        {
-            name: "Nicole Chen",
-            position: "Undergraduate researcher",
-            details: [
-                "B.S. in Computer Science, Emory University"
-            ],
-            imageSrc: "default.jpg", // Replace with actual image path
-            link: "https://virtuosoresearch.github.io/"
-        },        
+        // {
+        //     name: "Nicole Chen",
+        //     position: "Undergraduate researcher",
+        //     details: [
+        //         "B.S. in Computer Science, Emory University"
+        //     ],
+        //     imageSrc: "default.jpg", // Replace with actual image path
+        //     link: "https://virtuosoresearch.github.io/"
+        // },
         {
             name: "Chigozirim Ike",
             position: "Undergraduate student",
             details: [
                 "B.S. in Data Science \& Business Administration, Northeastern University"
             ],
-            imageSrc: "default.jpg", // Replace with actual image path
+            imageSrc: "portraits/chigo.png",
             link: "https://www.linkedin.com/in/chigo-ike/"
         },
         {
@@ -164,7 +164,7 @@ const Group: React.FC = () => {
             name: "Youran Ye",
             position: "M.S. alumni 2026",
             details: [
-                "Will be a Ph.D. student in Fall 2026",
+                "Now a Ph.D. student at Northeastern",
             ],
             imageSrc: "portraits/youran.jpg", // Replace with actual image path
             link: "/"
@@ -179,7 +179,7 @@ const Group: React.FC = () => {
         {
             name: "Abhinav Nippani",
             position: "M.S. alumni 2024",
-            details: ["Now working on a stealth startup"],
+            details: ["Now a software engineer at WellDhan"],
             imageSrc: "portraits/Abhinav_Nippani.jpeg",
             link: "https://www.linkedin.com/in/abhinav-nippani/"
         },
@@ -224,7 +224,21 @@ const Group: React.FC = () => {
             details: ["Now a software engineer at Palantir"],
             imageSrc: "default.jpg",
             link: "https://www.linkedin.com/in/liuminghao/"
-        }      
+        },
+        {
+            name: "Shreya Singh",
+            position: "M.S. alumni 2022",
+            details: ["Now working at Capital One"],
+            imageSrc: "portraits/shreya-singh.png",
+            link: "https://www.linkedin.com/in/shreya-singh-/"
+        },
+        {
+            name: "Virender Singh",
+            position: "Alumni 2021",
+            details: ["Graduated from Northeastern University; first job at Salesforce"],
+            imageSrc: "portraits/virender.png",
+            link: "https://www.linkedin.com/in/virender-singh7/"
+        }
     ];
 
     
