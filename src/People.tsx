@@ -234,8 +234,8 @@ const Group: React.FC = () => {
         },
         {
             name: "Virender Singh",
-            position: "Alumni 2021",
-            details: ["Graduated from Northeastern University; first job at Salesforce"],
+            position: "M.S. Alumni 2021",
+            details: ["Now working at Salesforce"],
             imageSrc: "portraits/virender.png",
             link: "https://www.linkedin.com/in/virender-singh7/"
         }
