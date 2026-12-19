@@ -21,15 +21,15 @@ const MTLAndFinetuning: React.FC = () => {
 	                    <li> Measurements and algorithms for robust fine-tuning.</li>
                     </ul>
                 </p>
-                <p><b>Contact: </b> <a href="https://www.hongyangzhang.com/">Ryan Zhang</a> </p>
+                <p><b>Contact: </b> <a href="https://www.hongyangzhang.com/">Hongyang Ryan Zhang</a> </p>
                 <p> <b>Research Team</b>
                     <ul>
-                        <li><a href="https://www.hongyangzhang.com/">Ryan Zhang</a>, Project lead</li>
+                        <li><a href="https://www.hongyangzhang.com/">Hongyang Ryan Zhang</a>, Principal Investigator</li>
                         <li><a href="https://lidongyue12138.github.io/">Dongyue Li</a>, Computer Science PhD student</li>
                         <li><a href="">Haotian Ju</a>, Data Analytics Engineering Master's student</li>
                         <li><a href="">Abhinav Nippani</a>, Computer Science Master's student</li>
+                        <li><a href="https://ziniuzhang.github.io/">Ziniu (Michael) Zhang</a>, Computer Science PhD student</li>                        
                         <li><a href="https://zhenshuozhang.github.io/">Zhenshuo Zhang</a>, Computer Science PhD student</li>
-                        <li><a href="https://ziniuzhang.github.io/">Ziniu (Michael) Zhang</a>, Computer Science PhD student</li>
                         <li><a href="https://www.minxuanduan.com/">Minxuan Duan</a>, Computer Science PhD student</li>
                     </ul>
                 </p>

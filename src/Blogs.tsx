@@ -20,7 +20,7 @@ const Blogs: React.FC = () => {
                     <Link reloadDocument to="/blogs/blog/EnsembleLoRANote">Efficient Ensemble for Fine-tuning Language Models on Multiple Datasets</Link>, Michael Zhang, August 2025
                 </li>
                 <li>
-                    <Link reloadDocument to="/blogs/blog/NoteJune">AY reflection</Link>, Ryan Zhang, August 2025
+                    <Link reloadDocument to="/blogs/blog/NoteJune">AY reflection</Link>, Hongyang Zhang, August 2025
                 </li>
                 <li>
                     <Link reloadDocument to="/blogs/blog/DDPMLearningNote">Denoising Diffusion Probabilistic Models</Link>, Jinhong Yu, December 2023
