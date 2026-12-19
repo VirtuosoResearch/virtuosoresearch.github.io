@@ -145,6 +145,18 @@ export const posters: Slide[] = [
 
 export const talks: Slide[] = [
     {
+        src: 'https://img.youtube.com/vi/bzeKoOqDhQA/maxresdefault.jpg',
+        videoId: 'bzeKoOqDhQA',
+        caption: 'Towards understanding multi-step reasoning: algorithmic and GNN perspectives',
+        date: 'Brown CS Theory Seminar, 2026',
+    },
+    {
+        src: 'https://img.youtube.com/vi/3Szq26lzhpE/maxresdefault.jpg',
+        videoId: '3Szq26lzhpE',
+        caption: 'Scalable multitask learning using gradient-based estimation of task affinity',
+        date: 'KDD 2024',
+    },
+    {
         src: 'https://img.youtube.com/vi/Wm61qG0XVB0/maxresdefault.jpg',
         videoId: 'Wm61qG0XVB0',
         caption: 'Boosting multitask learning on graphs through higher-order task affinities',
@@ -155,5 +167,11 @@ export const talks: Slide[] = [
         videoId: 'hkMp4N4Fghs',
         caption: 'Generalization effects of linear transformations in data augmentation',
         date: 'Workshop on Equivariance and Data Augmentation, 2020',
+    },
+    {
+        src: 'https://img.youtube.com/vi/pk3YxKHRhOI/maxresdefault.jpg',
+        videoId: 'pk3YxKHRhOI',
+        caption: 'Algorithmic regularization in over-parameterized matrix sensing and neural networks with quadratic activations',
+        date: 'COLT 2018',
     },
 ];
