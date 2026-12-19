@@ -19,7 +19,7 @@ const PublicationsByYear: React.FC = () => {
                                         .filter((publication) => publication.year === year)
                                         .map((publication, index) => (
                                             <li key={index}>
-                                                <h3><a href={publication.link}>{publication.title}</a></h3>
+                                                <h3>{publication.link ? <a href={publication.link}>{publication.title}</a> : publication.title}</h3>
                                                 <p><i>{publication.authors}</i></p>
                                                 <p>{publication.publishingSite} ({publication.date})</p>
                                             </li>

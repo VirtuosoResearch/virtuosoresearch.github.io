@@ -11,7 +11,7 @@ const PublicationsByTopic: React.FC = () => {
     // missing from this list is filtered out of the page entirely.
     const topicOrder = [
         'Matrix recovery',
-        'Neural net Hessian',
+        'Neural net Hessian and model quantization',
         'Multi-objective reinforcement learning',
         'Multitask learning',
         'Language models and reasoning',
@@ -40,7 +40,7 @@ const PublicationsByTopic: React.FC = () => {
                                     .filter((publication) => publication.topic === topic)
                                     .map((publication, index) => (
                                         <li key={index}>
-                                            <h3><a href={publication.link}>{publication.title}</a></h3>
+                                            <h3>{publication.link ? <a href={publication.link}>{publication.title}</a> : publication.title}</h3>
                                             <p><i>{publication.authors}</i></p>
                                             <p>{publication.publishingSite} ({publication.date})</p>
                                         </li>

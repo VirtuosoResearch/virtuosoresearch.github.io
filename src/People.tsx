@@ -65,8 +65,8 @@ const Group: React.FC = () => {
             name: "Hongyang Ryan Zhang",
             position: "Assistant Professor",
             details: [
-                "Postdoc in Statistics and Data Science at The Wharton School, University of Pennsylvania",
-                "Ph.D. in Computer Science, Stanford University"
+                "Postdoc, Statistics and Data Science, University of Pennsylvania",
+                "Ph.D., Computer Science, Stanford University"
             ],
             imageSrc: "portraits/hongyang.png", // Replace with actual image path
             link: "https://www.hongyangzhang.com/"
@@ -88,17 +88,17 @@ const Group: React.FC = () => {
             name: "Zhenshuo Zhang",
             position: "Ph.D. student",
             details: [
-                "B.Eng., Zhejiang University",
-                "M.S., Zhejiang University"
+                "B.Eng., Zhejiang University"
+                // "M.S., Zhejiang University"
             ],
             imageSrc: "portraits/zhenshuo.png", // Replace with actual image path
-            link: "https://zhenshuozhang.github.io/"
-        },        
+            link: "https://www.khoury.northeastern.edu/people/zhenshuo-zhang/"
+        },
         {
             name: "Tianyu Lu",
             position: "M.S. student",
             details: [
-                "BS in Mathematics, The Chinese University of Hong Kong"
+                "B.S. in Mathematics, The Chinese University of Hong Kong"
             ],
             imageSrc: "portraits/tianyu.jpg", // Replace with actual image path
             link: "https://www.linkedin.com/in/tianyu-lu-1a6a87326"
@@ -112,6 +112,15 @@ const Group: React.FC = () => {
         //     imageSrc: "default.jpg", // Replace with actual image path
         //     link: "https://virtuosoresearch.github.io/"
         // },
+        {
+            name: "Yuqi Chen",
+            position: "Undergraduate researcher",
+            details: [
+                "B.S. in Computer Science, Northeastern University"
+            ],
+            imageSrc: "default.jpg", // Replace with actual image path
+            link: "https://virtuosoresearch.github.io/#/people"
+        },
         {
             name: "Chigozirim Ike",
             position: "Undergraduate student",

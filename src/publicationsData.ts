@@ -1,5 +1,14 @@
 const publications = [
     {
+        year: 2027,
+        title: "Improved Neural Network Quantization Around Saddle Points Using Boundary-Aware Gradients",
+        link: "",
+        authors: "Zhenshuo Zhang, Tianyu Lu, and Hongyang R. Zhang",
+        publishingSite: "AAAI",
+        date: "2027, to appear",
+        topic: "Neural net Hessian and model quantization",
+    },
+    {
         year: 2026,
         title: "Multi-Objective Reinforcement Learning Using Routed Ensembles and Trajectory Attribution",
         link: "https://arxiv.org/abs/2610.35733",
@@ -51,7 +60,7 @@ const publications = [
         authors: "Dongyue Li, Zechun Liu, Kai Yi, Zhenshuo Zhang, Changsheng Zhao, Raghuraman Krishnamoorthi, Harshit Khaitan, Hongyang R. Zhang, and Steven Li",
         publishingSite: "ICML",
         date: "2026",
-        topic: "Neural net Hessian",
+        topic: "Neural net Hessian and model quantization",
     },
     {
         year: 2026,
@@ -132,7 +141,7 @@ const publications = [
         authors: "Hongyang R. Zhang, Dongyue Li, and Haotian Ju",
         publishingSite: "TMLR",
         date: "2024",
-        topic: "Neural net Hessian",
+        topic: "Neural net Hessian and model quantization",
     },
     {
         year: 2024,
@@ -213,7 +222,7 @@ const publications = [
         authors: "Haotian Ju, Dongyue Li, Aneesh Sharma, and Hongyang R. Zhang",
         publishingSite: "AISTATS",
         date: "2023",
-        topic: "Neural net Hessian",
+        topic: "Neural net Hessian and model quantization",
     },
     {
         year: 2023,
@@ -240,7 +249,7 @@ const publications = [
         authors: "Haotian Ju, Dongyue Li, and Hongyang R. Zhang",
         publishingSite: "ICML",
         date: "2022",
-        topic: "Neural net Hessian",
+        topic: "Neural net Hessian and model quantization",
     },
     {
         year: 2022,

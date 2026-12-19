@@ -16,6 +16,39 @@
     text-align: left;
 }
 
+/* Side by side, on one row: the contact column is exactly as wide as its address
+   line, and the other two share the remaining width, each starting from the width
+   of its own text. On narrower windows all three shrink and wrap. */
+@media (min-width: 821px) {
+    .footer {
+        flex-wrap: nowrap;
+    }
+
+    .footer-column-org,
+    .footer-column-funding {
+        flex: 1 1 auto;
+    }
+
+    .footer-column-contact {
+        flex: 0 1 auto;
+    }
+}
+
+/* Wide enough for the address to stay on one line: never squeeze the contact column. */
+@media (min-width: 1200px) {
+    .footer-column-contact {
+        flex-shrink: 0;
+    }
+}
+
+/* Wider still: keep the organisation line whole too, and let the funding sentence
+   wrap in the space between (two lines on a laptop, one on a wide monitor). */
+@media (min-width: 1366px) {
+    .footer-column-org {
+        flex-shrink: 0;
+    }
+}
+
 @media (max-width: 820px) {
     .footer {
         flex-direction: column;
